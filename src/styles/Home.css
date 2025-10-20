@@ -1,0 +1,63 @@
+.my-home{
+    width: 100%;
+    top: 80px;
+    min-height: 100vh;
+    background-color: #000000;
+    color: white;
+    padding:  3rem 5rem;
+}
+.home-details{
+    display: flex;
+    gap: 10rem;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+.profile-content{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    height: 300px;
+    box-shadow: 0 0 2px #2c0e00, 0 0 5px #2c0e00, 0 0 10px #2c0e00;
+    padding: 2rem 3rem;
+    border-radius:1rem;
+    gap: 1rem;
+    z-index: 1;
+}
+.home-img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    top: 0;
+    left: 0;
+    right: 0;
+    position: relative;
+    border: 1px solid #fff;
+}
+.home-img::after, .home-img::before{
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    background-image: conic-gradient( #fd0404, #00ff00,   #fbff02, #021bff, #fd0404);
+    translate: -50% -50%;
+    z-index: -1;
+    padding: 3px;
+    animation: spin infinite;
+}
+.home-img::before{
+    filter: blur(1.5rem);
+    opacity: 0.9;
+}
+@media (max-width: 36.2rem){
+    .home-details{
+        align-items: center;
+    }
+    .home-img{
+        width: 200px;
+        height: 200px;
+    }
+}
