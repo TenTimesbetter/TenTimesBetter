@@ -1,4 +1,25 @@
+@import url('./assets/fonts/fonts.css');
 @import "tailwindcss";
+
+
+
+@font-face {
+  font-family: "Aeonik";
+  src: url("/src/assets/fonts/aeoniktrial-regular.otf") format("opentype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Aeonik";
+  src: url("/src/assets/fonts/aeoniktrial-light.otf") format("opentype");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Aeonik";
+  src: url("/src/assets/fonts/aeoniktrial-bold.otf") format("opentype");
+  font-weight: 700;
+}
 
 @layer base {
   * {

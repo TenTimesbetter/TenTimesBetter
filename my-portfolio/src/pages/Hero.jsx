@@ -2,7 +2,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="mt-13 w-[90%] mx-auto flex flex-col gap-4 pt-10 sm:grid sm:grid-cols-3 sm:gap-6"
+      className="mt-13 w-[95%] mx-auto flex flex-col gap-4 pt-10 sm:grid sm:grid-cols-3 sm:gap-6"
     >
    
       <div className="sm:col-span-2 h-[20rem] t p-6 sm:p-8 lg:p-10 rounded-[2rem] bg-white/5 border border-white/10 backdrop-blur-xl flex flex-col justify-center md:justify-end">

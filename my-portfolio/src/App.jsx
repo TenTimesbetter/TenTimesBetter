@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import NeonBackground from './pages/NeonBackground'
 import Navbar from './components/Navbar'
+import Footer from './components/Footer'
 import Hero from './pages/Hero'
 import About from './pages/About'
 import Projects from './pages/Projects'
@@ -19,6 +20,7 @@ function App() {
           <About />
           <Projects />
           <Contact />
+          <Footer />
         </NeonBackground>
       </div>
     </>

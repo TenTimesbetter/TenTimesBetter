@@ -4,7 +4,7 @@ const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <nav className="w-[90%] h-[60px] fixed top-4 left-1/2 -translate-x-1/2 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl shadow-2xl z-50">
+    <nav className="w-[95%] h-[60px] fixed top-4 left-1/2 -translate-x-1/2 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl shadow-2xl z-50">
       <div className="w-full h-full flex items-center justify-between px-6">         
         <h2 className="text-xl font-bold text-white cursor-pointer">
           TenTimes<span className="text-orange-500">Better</span>
